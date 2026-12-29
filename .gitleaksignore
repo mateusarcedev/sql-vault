@@ -1,0 +1,5 @@
+# Valor fictício de teste (base64 de sequência 0123...) usado na CI; não é segredo real.
+c56028040bfe18b334e1229db177ebe8aaf6168e:.github/workflows/ci.yml:generic-api-key:15
+c56028040bfe18b334e1229db177ebe8aaf6168e:.github/workflows/ci.yml:generic-api-key:314
+30f5b1fecb5ea77913df6a49d14e56e9e623b817:.github/workflows/ci.yml:generic-api-key:395
+6ac7c77f5df93a43923ffb1736b539236438dc08:.github/workflows/ci.yml:generic-api-key:402

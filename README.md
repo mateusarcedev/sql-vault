@@ -230,7 +230,7 @@ O projeto inclui:
 - Prisma CLI isolado da imagem que atende tráfego;
 - migrations executadas em serviço one-shot antes do app;
 - CI com lint, typecheck, **132 testes unitários/API + 8 cenários E2E Playwright**, build, healthcheck Docker e validação do stack de produção;
-- CodeQL, gitleaks, Dependabot e auditoria de dependências;
+- CodeQL, gitleaks e auditoria de dependências;
 - backup e restore PostgreSQL validados em CI.
 
 Consulte também [SECURITY.md](SECURITY.md).
